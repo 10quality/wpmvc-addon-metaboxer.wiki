@@ -1,3 +1,5 @@
 This is an Add-On for the [WordPress MVC](https://www.wordpress-mvc.com/) framework.
 
 This add-on will allow you to maintain and auto-generate metaboxes and custom fields for [Post models](https://www.wordpress-mvc.com/v1/models/post-models/). Models are self-contained and can be instantiated across WordPress via PHP.
+
+ * [Install and Setup](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Install)
