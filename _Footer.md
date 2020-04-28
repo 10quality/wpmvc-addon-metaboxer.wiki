@@ -1,0 +1,1 @@
+(c) 2020 [10 Quality Studio](https://www.10quality.com/).
