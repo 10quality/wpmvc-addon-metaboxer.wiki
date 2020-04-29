@@ -16,3 +16,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
         * [Select2](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2)
         * [Choose](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Choose)
         * [Switch](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Switch)
+        * [Datepicker](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Datepicker)
