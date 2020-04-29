@@ -2,10 +2,10 @@ Metaboxes, tabs and fields should be added using the `metaboxes` array property 
 
 ## Content
 
- * Metaboxes
-    * Options
- * Tabs
-    * Options
+ * [Metaboxes](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#metaboxes)
+    * [Options](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#metabox-options)
+ * [Tabs](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#tabs)
+    * [Options](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#tab-options)
  * Fields
     * Options
     * Types/Controls
@@ -72,6 +72,95 @@ class Post extends Model
             ],
 
             // Other metaboxes...
+        ];
+    }
+}
+```
+
+## Tabs
+
+Tabs are defined inside each `metabox` array, for example:
+```php
+class Post extends Model
+{
+    // Class properties and methods...
+
+    protected function init()
+    {
+        $this->metaboxes = [
+            'metabox_id' => [
+                'tabs' => [
+                    'tab_id' => [...],
+                    'tab_id2' => [...],
+                    // Other tabs...
+                ],
+            ],
+            // Other metaboxes...
+        ];
+    }
+}
+```
+
+### Tab options
+
+The following are the tab options that can be configured:
+```php
+class Post extends Model
+{
+    // Class properties and methods...
+
+    protected function init()
+    {
+        $this->metaboxes = [
+
+            'metabox_id' => [
+                'tabs' => [
+
+                    'tab_id' => [
+
+                        // The tab title to be displayed in the toggle button
+                        'title' => __( 'Metabox #1', 'my-domain' ),
+
+                        // The tab description to be displayed at the beginning
+                        // of the tab content.
+                        // Default: Empty (not displayed)
+                        'description' => __( 'Custom tab description', 'my-domain' ),
+
+                        // Font Awesome version 4.7 icon to be displayed
+                        // before the title
+                        'icon' => 'fa-share',
+
+                        // List of fields to display.
+                        // Default: Empty array
+                        'fields' => [],
+                    ],
+
+                    // Other tabs...
+                ],
+            ],
+
+            // Other metaboxes...
+        ];
+    }
+}
+```
+
+### No tabs
+
+If your model will not have multiple tabs, you can use `self::NO_TAB` as tab ID:
+```php
+class Post extends Model
+{
+    // Class properties and methods...
+
+    protected function init()
+    {
+        $this->metaboxes = [
+            'metabox_id' => [
+                'tabs' => [
+                    self::NO_TAB => [...],
+                ],
+            ],
         ];
     }
 }
