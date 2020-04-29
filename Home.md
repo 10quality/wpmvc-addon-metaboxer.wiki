@@ -9,3 +9,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
         * [Sections](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Section-Open-Close)
         * [Callback](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Callback)
         * [Repeater](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Repeater)
+        * [Input](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Input)
