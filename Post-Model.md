@@ -4,9 +4,9 @@ A metaboxer post model is an extension of the [Post Model](https://www.wordpress
 
 ## Content
 
- * Create a post model
- * Convert to a metaboxer model
- * Register metaboxer models
+ * [Create a post model](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Post-Model#create-a-post-model)
+ * [Convert to a metaboxer model](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Post-Model#convert-to-a-metaboxer-model)
+ * [Register metaboxer models](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Post-Model#register-metaboxer-models)
 
 ## Create a Post model
 
