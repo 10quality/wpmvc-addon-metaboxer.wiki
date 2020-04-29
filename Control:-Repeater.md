@@ -2,7 +2,7 @@ Controls used as [field types](https://github.com/10quality/wpmvc-addon-metaboxe
 
 **NOTE: Not all field controls are supported with the repeater.**
 
-* [Supported controls](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Repeater#supported-controls)
+* [Supported controls](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Repeater#supported-controls)
 
 ## Usage
 
