@@ -13,3 +13,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
         * [Checkbox](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Checkbox)
         * [Radio](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Radio)
         * [Select](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select)
+        * [Select2](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2)
