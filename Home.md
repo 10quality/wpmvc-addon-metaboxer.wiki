@@ -19,3 +19,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
         * [Datepicker](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Datepicker)
         * [Datetime picker](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Datetime-picker)
         * [Colorpicker](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Colorpicker)
+        * [Pages](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Pages)
