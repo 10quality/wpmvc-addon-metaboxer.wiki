@@ -53,7 +53,7 @@ class Post extends Model
                 // Default: advanced
                 'context' => 'advanced',
 
-                // The priority within the context where the boxes should show ('high', 'low')
+                // The priority within the context where the boxes should show
                 // @link https://developer.wordpress.org/reference/functions/add_meta_box/
                 // Default: default
                 'priority' => 'default',
