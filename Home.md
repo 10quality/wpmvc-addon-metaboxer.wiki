@@ -4,3 +4,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
 
  * [Install and Setup](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Install)
  * [Post Model](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Post-Model)
+    * [Metaboxes, tabs and fields](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#fields)
