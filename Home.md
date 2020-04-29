@@ -11,3 +11,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
         * [Repeater](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Repeater)
         * [Input](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Input)
         * [Checkbox](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Checkbox)
+        * [Radio](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Radio)
