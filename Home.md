@@ -21,3 +21,4 @@ This add-on will allow you to maintain and auto-generate metaboxes and custom fi
         * [Colorpicker](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Colorpicker)
         * [Pages](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Pages)
         * [Media](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Media)
+        * [Textarea](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Textarea)
