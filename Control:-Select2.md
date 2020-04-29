@@ -2,13 +2,13 @@ Control used as a [field type](https://github.com/10quality/wpmvc-addon-metaboxe
 
 ## Content
 
- * [Options](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#options)
- * [Single usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#single-usage)
- * [Multiple usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#multiple-usage)
- * [Remote usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#remote-usage)
- * [Format results](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#format-results)
-    * [Via HTML parsing](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#via-html-parsing)
-    * [Via Javascript](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#via-javascript)
+ * [Options](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#options)
+ * [Single usage](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#single-usage)
+ * [Multiple usage](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#multiple-usage)
+ * [Remote usage](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#remote-usage)
+ * [Format results](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#format-results)
+    * [Via HTML parsing](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#via-html-parsing)
+    * [Via Javascript](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Control:-Select2#via-javascript)
 
 ## Options
 
