@@ -6,9 +6,9 @@ Metaboxes, tabs and fields should be added using the `metaboxes` array property 
     * [Options](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#metabox-options)
  * [Tabs](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#tabs)
     * [Options](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#tab-options)
- * Fields
-    * Options
-    * Types/Controls
+ * [Fields](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#fields)
+    * [Options](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#field-options)
+    * [Types/Controls](https://github.com/10quality/wpmvc-addon-metaboxer/wiki/Metaboxes,-Tabs-and-Fields#field-types-controls-list)
 
 ## Metaboxes
 
@@ -165,3 +165,140 @@ class Post extends Model
     }
 }
 ```
+
+## Fields
+
+Fields are defined inside each `fields` array of each tab, for example:
+```php
+class Post extends Model
+{
+    // Class properties and methods...
+
+    protected function init()
+    {
+        $this->metaboxes = [
+            'metabox_id' => [
+                'tabs' => [
+                    'tab_id' => [
+                        'fields' => [
+                            'field_id' => [...],
+                            'field_id2' => [...],
+                            'custom_id' => [...],
+                            // Other fields...
+                        ],
+                    ],
+                    // Other tabs...
+                ],
+            ],
+            // Other metaboxes...
+        ];
+    }
+}
+```
+
+### Field options
+
+The following are the field options that can be configured:
+```php
+class Post extends Model
+{
+    // Class properties and methods...
+
+    protected function init()
+    {
+        $this->metaboxes = [
+            'metabox_id' => [
+                'tabs' => [
+                    'tab_id' => [
+                        'fields' => [
+
+                            'field_id' => [
+
+                                // The type of control that will handle the field.
+                                // Default: input(text)
+                                'type' => 'input',
+
+                                // Field title to display.
+                                // Default: field_id
+                                'title' => __( 'Field title', 'my-domain' ),
+
+                                // Boolean flag that indicates if the title should
+                                // be displayed or not.
+                                // Default: true
+                                'show_title' => false,
+
+                                // Optional field description to display.
+                                // Default: Null
+                                'description' => __( 'Field description', 'my-domain' ),
+
+                                // Default value when rendering the form.
+                                // Default: null
+                                'default' => null,
+
+                                // Indicates where to store the value for this field.
+                                // By default, all fields are stored as individual meta values
+                                // in the postmeta table; the field_id is used as meta key.
+                                // If the storage is set to model, then this field_id + its value will
+                                // be stored along side other fields configured the same, inside
+                                // a single meta value, allowing to optimize and reduce the size
+                                // of the postmeta table. (Do not use this option on fields that
+                                // will be used on SQL queries).
+                                // Default: null (individual meta values)
+                                'storage' => 'model',
+
+                                // Additional css classes.
+                                // Default: null
+                                'class' => ['my-css-class'],
+
+                                // Sanitization callback to use, if set to true, it will use the
+                                // the sanitization set by WPMVC\Request, if set to false,
+                                // no sanitization is applied. This accepts a callable. Default: true
+                                'sanitize_callback' => 'my_custom_sanitize_callable',
+
+                                // Control options. Default: Empty
+                                // The options vary depending on the control selected for the field.
+                                'control' => [],
+
+                                // Allows to hide/show the field based on conditions.
+                                // See the documentation article for this.
+                                'show_if' => [...],
+                                'hide_if' => [...],
+
+                            ],
+
+                            // Other fields...
+                        ],
+                    ],
+                    // Other tabs...
+                ],
+            ],
+            // Other metaboxes...
+        ];
+    }
+}
+```
+
+**NOTE:** The field options are optional, you don't need to configure all of them if you don't plan to use them.
+
+### Field types (controls list)
+
+| Type | Description | Documentation |
+| --- | --- | --- |
+| `section_open` | Opens a fieldset (field section) wrapper. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close) |
+| `section_close` | Closes an opened fieldset (field section) wrapper. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close) |
+| `section_separator` | Displays a line between fieldsets (field sections). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close#separator) |
+| `callback` | Calls to a custom callback, useful to render custom HTML. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Callback) |
+| `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Input) |
+| `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox) |
+| `radio` | Displays an HTML radio group `<input[type="radio"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio) |
+| `select` | Displays an HTML select `<select>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select) |
+| `select2` | Displays an select2 js component `<select>`. Allows for multiple selection and remote data sources. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2) |
+| `choose` | Displays a choose input (based on images, dashicons or font awesome). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose) |
+| `switch` | Displays an on/off switch. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Switch) |
+| `colorpicker` | Displays a color picker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Colorpicker) |
+| `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
+| `datetimepicker` | Displays a datetime picker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datetime-picker) |
+| `pages` | Displays a dropdown with all WordPress pages listed. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages) |
+| `media` | Calls to Media Uploader / Media library to select media files. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Media) |
+| `textarea` | Displays a HTML textarea`<textarea>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Textarea) |
+| `editor` | Displays a text editor based on `wp_editor()`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Editor) |
